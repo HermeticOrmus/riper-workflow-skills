@@ -1,0 +1,12 @@
+{
+  "name": "riper-workflow",
+  "description": "RIPER methodology as a Claude Code skill: Research, Innovate, Plan, Execute, Review. Five phases with separate access modes, an artifact per phase, and an approval gate before Execute.",
+  "author": {
+    "name": "HermeticOrmus",
+    "url": "https://github.com/HermeticOrmus"
+  },
+  "homepage": "https://github.com/HermeticOrmus/riper-workflow-skills",
+  "repository": "https://github.com/HermeticOrmus/riper-workflow-skills",
+  "license": "MIT",
+  "keywords": ["riper", "workflow", "planning", "review"]
+}
