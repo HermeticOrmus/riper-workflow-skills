@@ -1,0 +1,15 @@
+{
+  "name": "riper-workflow-skills",
+  "description": "The RIPER workflow skill for Claude Code: Research, Innovate, Plan, Execute, Review.",
+  "owner": {
+    "name": "HermeticOrmus",
+    "url": "https://github.com/HermeticOrmus"
+  },
+  "plugins": [
+    {
+      "name": "riper-workflow",
+      "source": "./",
+      "description": "RIPER methodology as a Claude Code skill: Research, Innovate, Plan, Execute, Review."
+    }
+  ]
+}

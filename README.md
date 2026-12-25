@@ -19,6 +19,8 @@
 
 > **A single `CLAUDE.md` for the RIPER methodology — Research, Innovate, Plan, Execute, Review. Five-phase systematic development for complex multi-step work.**
 
+Install it with one line: see [Install](#install).
+
 ## Why RIPER
 
 Most coding mistakes happen at phase boundaries. You research a bit, plan a bit, code a bit, all mixed together. The result: plans that miss what research would have caught, code that drifts from the plan, reviews that find nothing because they're done at the same level of context as the writing.
@@ -47,15 +49,54 @@ Full content: [`CLAUDE.md`](CLAUDE.md). Worked task example: [`EXAMPLES.md`](EXA
 
 ## Install
 
-### As a project CLAUDE.md
+### One line, as a Claude Code plugin
+
+```bash
+claude plugin install riper-workflow --marketplace HermeticOrmus/riper-workflow-skills
+```
+
+This adds the repository as a plugin marketplace and installs its one plugin, `riper-workflow`. `claude plugin validate` says the one-step form works on Claude Code 2.1.275 or later. The skill then runs as `/riper-workflow:riper-workflow`. To check what was installed:
+
+```bash
+claude plugin details riper-workflow
+```
+
+On an older Claude Code, the same install takes two commands:
+
+```bash
+claude plugin marketplace add HermeticOrmus/riper-workflow-skills
+claude plugin install riper-workflow@riper-workflow-skills
+```
+
+### One line, with the `skills` CLI
+
+For Claude Code and the other agents that the open agent skills CLI supports. It installs the skill into the current project:
+
+```bash
+npx skills add HermeticOrmus/riper-workflow-skills
+```
+
+To list the skills of this repository without installing anything:
+
+```bash
+npx skills add HermeticOrmus/riper-workflow-skills --list
+```
+
+### By hand (fallback)
+
+As a project `CLAUDE.md`:
 
 ```bash
 curl -o CLAUDE.md https://raw.githubusercontent.com/HermeticOrmus/riper-workflow-skills/main/CLAUDE.md
 ```
 
-### As a Claude Code skill
+As a personal Claude Code skill, copy the folder [`skills/riper-workflow/`](skills/riper-workflow/):
 
-The same content as an installable skill: [`skills/riper-workflow/`](skills/riper-workflow/).
+```bash
+git clone https://github.com/HermeticOrmus/riper-workflow-skills.git
+mkdir -p ~/.claude/skills
+cp -r riper-workflow-skills/skills/riper-workflow ~/.claude/skills/
+```
 
 ### In Cursor
 
